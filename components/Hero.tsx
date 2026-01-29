@@ -1,0 +1,3 @@
+{
+  "content": "\"use client\";\n\nimport React from 'react';\n\nexport default function Hero() {\n  return (\n    <section id=\"hero\" className=\"w-full flex flex-col items-center justify-center text-center py-32 bg-cream px-4 rounded shadow-md max-w-4xl mx-auto\">\n      <h2 className=\"text-5xl font-extrabold mb-6 text-coffee\">Welcome to Bean and Brew</h2>\n      <p className=\"text-xl mb-8 max-w-xl text-coffee/90\">\n        Freshly brewed coffee to energize your day. Enjoy our cozy atmosphere and delicious blends.\n      </p>\n      <a \n        href=\"#menu\" \n        className=\"px-8 py-4 bg-accent text-cream rounded font-bold hover:bg-coffee hover:text-cream transition\"\n      >\n        See Our Menu\n      </a>\n    </section>\n  );\n}\n"
+}

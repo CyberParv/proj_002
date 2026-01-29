@@ -1,0 +1,3 @@
+{
+  "content": "\"use client\";\n\nimport React from 'react';\n\ninterface ErrorProps {\n  error: Error;\n  reset: () => void;\n}\n\nexport default function Error({ error, reset }: ErrorProps) {\n  return (\n    <html>\n      <body className=\"h-screen flex flex-col justify-center items-center bg-cream text-coffee\">\n        <h2 className=\"text-3xl font-bold mb-4\">Something went wrong!</h2>\n        <p className=\"mb-8\">{error.message}</p>\n        <button\n          onClick={() => reset()}\n          className=\"px-6 py-3 bg-accent text-cream rounded font-semibold hover:bg-coffee transition\"\n        >\n          Try again\n        </button>\n      </body>\n    </html>\n  );\n}\n"
+}

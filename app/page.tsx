@@ -1,0 +1,3 @@
+{
+  "content": "\"use client\";\n\nimport Hero from '../components/Hero';\nimport Menu from '../components/Menu';\nimport ContactForm from '../components/ContactForm';\nimport Header from '../components/Header';\nimport Footer from '../components/Footer';\n\nexport default function Home() {\n  return (\n    <>\n      <Header />\n      <main className=\"flex flex-col items-center justify-center min-h-screen p-4\">\n        <Hero />\n        <Menu />\n        <ContactForm />\n      </main>\n      <Footer />\n    </>\n  );\n}\n"
+}

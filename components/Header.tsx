@@ -1,0 +1,3 @@
+{
+  "content": "\"use client\";\n\nimport React from 'react';\n\nexport default function Header() {\n  return (\n    <header className=\"w-full bg-coffee text-cream p-4 shadow-md fixed top-0 z-10\">\n      <nav className=\"container mx-auto flex justify-between items-center\">\n        <h1 className=\"text-2xl font-bold\">Bean and Brew</h1>\n        <ul className=\"flex space-x-6\">\n          <li><a href=\"#hero\" className=\"hover:text-accent\">Home</a></li>\n          <li><a href=\"#menu\" className=\"hover:text-accent\">Menu</a></li>\n          <li><a href=\"#contact\" className=\"hover:text-accent\">Contact</a></li>\n        </ul>\n      </nav>\n    </header>\n  );\n}\n"
+}

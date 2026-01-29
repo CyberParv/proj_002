@@ -1,0 +1,3 @@
+{
+  "content": "import './globals.css';\nimport type { Metadata } from 'next';\n\nexport const metadata: Metadata = {\n  title: 'Bean and Brew - Coffee Shop',\n  description: 'Welcome to Bean and Brew, the best coffee shop in town',\n  keywords: 'coffee, coffee shop, bean and brew, espresso, latte, cappuccino, menu, contact',\n  author: 'Bean and Brew',\n};\n\nexport default function RootLayout({\n  children,\n}: {\n  children: React.ReactNode;\n}) {\n  return (\n    <html lang=\"en\">\n      <body>\n        {children}\n      </body>\n    </html>\n  );\n}\n"
+}
